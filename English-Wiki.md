@@ -1,8 +1,8 @@
-Everything Primary Skill Evolution changes, with the numbers. The [README](https://github.com/GreenAlen22/rorr-PrimarySkillEvolution) is the short version; this page is for when you want to know exactly how a thing works. Click a section to open it.
+How every change in Primary Skill Evolution works, with the numbers. The short version is in the [README](https://github.com/GreenAlen22/rorr-PrimarySkillEvolution). Click a section to open it.
 
 ## The Action key
 
-The mod adds one key, **Action**. It is R by default; rebind it in Game settings > Mods tab.
+The mod adds one key, Action. It is R by default, and you can rebind it in Game settings > Mods tab.
 
 What it does depends on who you play:
 
@@ -16,20 +16,21 @@ What it does depends on who you play:
 <details>
 <summary><strong>Gunners</strong>: magazines, active reload, mouse aim</summary>
 
-Commando, Bandit, Enforcer, Pilot, ROBOMANDO and Engineer can't shoot forever anymore. Every primary has a magazine, and the rounds left are shown above the primary skill icon, like `9/16`.
+Commando, Bandit, Enforcer, Pilot, ROBOMANDO and Engineer now run out of ammo. Every primary has a magazine, and the rounds left are shown above the primary skill icon, like `9/16`.
 
 ### Reloading
 
 An empty magazine starts reloading by itself. Press Action to reload early, while there are still rounds left.
 
-A bar shows up over your head, and a white marker runs across it. The colored part in the middle is the window: it takes your survivor's color and covers the middle fifth of the bar. Press Action again while the marker is inside it.
+A bar shows up over your head with a white marker running across it. The colored part in the middle is the window. It takes your survivor's color and covers the middle fifth of the bar. Press Action again while the marker is inside it.
 
-- **Hit.** The reload ends right away, the magazine is full, and you get **Perfect Reload** for 7 seconds: +25% attack speed, +10% movement speed, and 4% of the damage your primary deals comes back as health.
-- **Miss.** The window turns dark red, the reload plays out to the end, and only half of the missing rounds come back.
+If you hit the window, the reload ends right away with a full magazine, and you get Perfect Reload for 7 seconds: +25% attack speed, +10% movement speed, and 4% of the damage your primary deals comes back as health.
 
-Hit or miss, the window is gone for the next 7 seconds. Reloads during that time have no window at all, so Perfect Reloads can't be chained, and mashing the key doesn't help.
+If you miss, the window turns dark red, the reload plays out to the end, and only half of the missing rounds come back.
 
-Attack speed makes reloads shorter, and the window shrinks along with the bar. It never gets shorter than about an eighth of a second, so even a very fast build has something to aim for.
+Either way, the window is gone for the next 7 seconds. Reloads during that time have no window at all, so you can't chain Perfect Reloads or mash your way into one.
+
+Attack speed makes reloads shorter, and the window shrinks along with the bar. It never gets shorter than about an eighth of a second, so even a very fast build can still hit it.
 
 ![Active reload](https://raw.githubusercontent.com/GreenAlen22/rorr-PrimarySkillEvolution/main/reload.gif)
 
@@ -41,8 +42,8 @@ Attack speed makes reloads shorter, and the window shrinks along with the bar. I
 | Pilot | Clusterfire | 9 | 1.4 s | ±35° |
 | Pilot | Rapid Fire | 30 | 1.6 s | ±30° |
 | ROBOMANDO | SINGLE FIRE | 10 | 1.2 s | ±30° |
-| Engineer | Tri-nade | 4 volleys | 1.5 s | — |
-| Engineer | Mortar Barrage | 16 shells | 1.6 s | — |
+| Engineer | Tri-nade | 4 volleys | 1.5 s | no |
+| Engineer | Mortar Barrage | 16 shells | 1.6 s | no |
 | Sniper | Snipe | vanilla | vanilla | ±20° |
 | Enforcer | Shrapnel Grenade | vanilla | vanilla | ±40° |
 
@@ -50,11 +51,11 @@ Reload times are at base attack speed. Pilot's two primaries keep separate magaz
 
 ### Mouse aim
 
-Turn on the game's **Use Mouse Aim?** option, and primary shots fly toward the cursor instead of straight ahead.
+Turn on the game's "Use Mouse Aim?" option, and primary shots fly toward the cursor instead of straight ahead.
 
-Each gun has a cone, the last column of the table. Aim past its edge and the shot stays on the edge: a shotgun behind a shield can't fire straight up. Spread works as before.
+Each gun can only turn so far up or down; that limit is the aim cone in the table. Aim past it and the shot stays at the edge, so a shotgun behind a shield won't fire straight up. Spread works as before.
 
-The vanilla aiming reticle turns with the shot, so the dashed line shows where the bullet will really go. Enforcer's Shrapnel Grenade keeps its arc and just flies the way you aim. Sniper's Snipe aims too, but keeps the vanilla reload.
+The vanilla aiming reticle turns with the shot, and its dashed line shows where the bullet will really go. Enforcer's Shrapnel Grenade keeps its arc and flies the way you aim. Sniper's Snipe aims too, but reloads the vanilla way.
 
 With keyboard aim or a gamepad nothing changes.
 
@@ -69,32 +70,33 @@ With keyboard aim or a gamepad nothing changes.
 
 Arrows fly toward the cursor, up to 25° above or below the horizontal.
 
-Press Action to **mark** the enemy closest to the cursor. It has to be within about 4 m of the cursor. The mark is four corner brackets in your player color. Press Action with nobody near the cursor and the mark comes off. It also goes away when the target dies.
+Press Action to mark the enemy closest to the cursor, as long as it is within about 4 m of it. The mark is four corner brackets in your player color. Pressing Action with nobody near the cursor takes the mark off, and it also goes away when the target dies.
 
 While there is a mark, an arrow flies where you shot it until it gets within about 10 m of the mark, then curves into it. On the way it passes through every other enemy.
 
-Mark or no mark, every third hit on the same target is a critical strike and ricochets into the nearest enemy within 5 m. The count starts over if you don't hit that target for 2 seconds. Strafe arrows also go through walls up to five blocks thick.
+With or without a mark, every third hit on the same target is a critical strike and ricochets into the nearest enemy within 5 m. The count starts over if you don't hit that target for 2 seconds. Strafe arrows also go through walls up to five blocks thick.
 
 ![Strafe mark](https://raw.githubusercontent.com/GreenAlen22/rorr-PrimarySkillEvolution/main/strafe.gif)
 
 ### Huntress: Pierce, and Loader: Bullet Punch
 
-Both attacks charge before they fire. Now the charge has a window between 70% and 85%, and a sound plays when the charge enters it. Huntress gets a bar over her head; on Loader the window is drawn right on his own charge bar.
+Both attacks charge before they fire. The charge now has a window between 70% and 85%, and a sound plays when the charge enters it. Huntress gets a bar over her head, and on Loader the window is drawn on his own charge bar.
 
-Release inside the window and the shot goes out fully charged. Pierce's arrow comes out twice as big, hitbox included. You also get **Steady Hand**: +30% attack speed for 7 seconds, so the next charge fills faster. While it lasts, there is no window.
+Release inside the window and the shot goes out fully charged. Pierce's arrow comes out twice as big, hitbox included. You also get Steady Hand, +30% attack speed for 7 seconds, which makes the next charge fill faster. There is no window while it lasts.
 
 ### CHEF: DICE
 
-Now you can catch your cleaver. When a cleaver is coming back, a ring appears around CHEF for the last moment before it reaches him. Press the primary while the ring is there. A press a split second after the cleaver vanished still counts.
+You can catch your cleaver now. When one is coming back, a ring appears around CHEF for the last moment before it reaches him. Press the primary while the ring is up. A press a split second after the cleaver vanished still counts.
 
-- A normal catch makes the next throw **Sharpened**: +50% damage, and the cleavers fly 25% faster and about one and a half times as far. It waits up to 10 seconds for that throw. After a catch, the ring doesn't show up for 3 seconds.
-- Catch MINCE, when all nine cleavers come back together, and CHEF throws it again right away without spending his empower. MINCE has no pause between catches.
+A normal catch makes the next throw Sharpened: +50% damage, and the cleavers fly 25% faster and about one and a half times as far. Sharpened waits up to 10 seconds for that throw. After a catch the ring doesn't show up for 3 seconds.
+
+MINCE works differently. When all nine of its cleavers come back together and you catch them, CHEF throws MINCE again right away without spending his empower, and there is no pause between these catches.
 
 ![CHEF catch](https://raw.githubusercontent.com/GreenAlen22/rorr-PrimarySkillEvolution/main/chef.gif)
 
 ### Artificer: Flame Chakrams
 
-The chakram flies to the cursor instead of a random point: no closer than 1 m, no farther than about 10 m, and up to 30° above or below the horizontal. The rest is vanilla. It hangs there and burns, comes back cutting on the way, and goes through walls.
+The chakram flies to the cursor instead of a random point: at least 1 m away, at most about 10 m, and up to 30° above or below the horizontal. After that it behaves as in vanilla. It hangs there and burns, comes back cutting on the way, and goes through walls.
 
 Action sets four burning chakrams spinning in a ring around Artificer for 4 seconds. The cooldown is 12 seconds.
 
@@ -103,7 +105,7 @@ Action sets four burning chakrams spinning in a ring around Artificer for 4 seco
 <details>
 <summary><strong>Melee</strong>: stamina, finisher, series, lunge, launcher</summary>
 
-All of this works for these attacks:
+These attacks use the melee rules:
 
 | Survivor | Primary | Strikes in a full stamina bar |
 |---|---|:--:|
@@ -119,28 +121,21 @@ All of this works for these attacks:
 | Sniper | Improvise | 5 |
 | CHEF | SLICE | 8 |
 
-Two meters appear in the top right corner, next to the timer: stamina with a lightning emblem, and rage in your survivor's color.
+Two meters appear in the top right corner, next to the timer. The one with a lightning emblem is stamina; the one in your survivor's color is rage.
 
 ### Stamina
 
-Every strike spends some stamina. A full bar is about four seconds of nonstop swinging; the last column of the table shows how many strikes that is for each attack. Stop for 2 seconds and it starts to refill. From empty to full takes 1.5 seconds.
+Every strike spends some stamina. A full bar lasts about four seconds of nonstop swinging. Stop for 2 seconds and it starts to refill, and it goes from empty to full in 1.5 seconds.
 
-Swing it down to zero and you get **Breathless**: −30% attack speed and −30% damage, until the bar is back to a third.
+If you run it down to zero, you get Breathless: −30% attack speed and −30% damage until the bar is back to a third.
 
-You can also get it back without stopping. Once stamina drops below a third, a bar runs over your head for 1.2 seconds with a window in the middle. Press Action or Interact while the marker is inside it:
+You can refill it without stopping. Once stamina drops below a third, a bar runs over your head for 1.2 seconds with a window in the middle. Press Action or Interact while the marker is inside it. Stamina then fills up to 150%, with the extra shown in gold and spent first, and you get Second Wind: +20 armor for 7 seconds.
 
-- stamina fills up to 150%. The extra shows in gold and is spent first;
-- you get **Second Wind**: +20 armor for 7 seconds.
-
-Hit or miss, the window is gone for 7 seconds. While that bar is running, Action goes to the window, not to the lunge.
+Hit or miss, the window is gone for 7 seconds. While that bar is running, Action goes to the window instead of the lunge.
 
 ### Finisher and Rage
 
-Strikes that hit an enemy fill the rage meter. After 30 such strikes it goes off by itself:
-
-- an explosion around you, about 4 m to each side, deals 500% damage, knocks enemies up and stuns them for 1.5 seconds;
-- your survivor's signature goes off, see the table below;
-- you get **Rage** for 8 seconds: every attack deals 35% more damage and heals you for 10% of the damage dealt.
+Strikes that hit an enemy fill the rage meter. After 30 of them it goes off by itself. An explosion around you, about 4 m to each side, deals 500% damage, knocks enemies up and stuns them for 1.5 seconds. At the same time your survivor's signature goes off, and you get Rage for 8 seconds: every attack deals 35% more damage and heals you for 10% of the damage dealt.
 
 During Rage the meter drains, and strikes don't fill it. Nothing else empties it, not even dying.
 
@@ -151,16 +146,16 @@ During Rage the meter drains, and strikes don't fill it. Nothing else empties it
 | Miner | 10 pickaxes rain down around him, 200% damage each |
 | Sniper | Marks the 6 nearest enemies within 20 m for 8 seconds. His hits on them are always critical |
 | Acrid | Starts an Epidemic on the nearest enemy within 20 m |
-| Mercenary | Time stops. The screen gets cut 8 times: every enemy in view takes 150% per cut and can't move. Then the screen shatters for a final 500% and a 3-second stun. Mercenary can't be hurt while it plays |
-| Loader | Throws everything within 8 m sky-high, 1000% damage |
+| Mercenary | Time stops and the screen gets cut 8 times. Each cut deals 150% to every enemy in view and keeps them from moving. Then the screen shatters for a final 500% and a 3-second stun. Mercenary can't be hurt while it plays |
+| Loader | Throws everything within 8 m sky-high for 1000% damage |
 | CHEF | While Rage lasts, every kill drops a snack, a temporary food item |
 | Drifter | 4 temporary items |
 
-Every survivor's finisher also has its own look.
+Each survivor's finisher also has its own animation.
 
 ### Series
 
-A style rank on the right side of the screen: a letter and a word under it. It is just for show and changes no stats.
+The series is a style rank on the right side of the screen, a letter with a word under it. It changes no stats.
 
 | Rank | Word | Points needed |
 |:--:|---|:--:|
@@ -172,29 +167,25 @@ A style rank on the right side of the screen: a letter and a word under it. It i
 | SS | Typhoon | 80 |
 | SSS | Deluge | 110 |
 
-How points come in:
+Every hit on an enemy scores points, whatever skill it came from. A strike or any other skill gives 1, a lunge or a launcher 2, and a finisher 3. That number is multiplied by how much of the enemy's health the hit took. Chip damage on a boss is worth half, a fifth of a Lemurian's health is worth one and a half times, and a one-shot three times. Since it counts the share of health, a hit weighs the same on any difficulty and with any build. Critical strikes are worth 1.5 times more on top of that.
 
-- Every hit on an enemy scores, whatever skill it came from. A strike or any other skill gives 1, a lunge or a launcher 2, a finisher 3.
-- That gets multiplied by how hard the hit was, as a share of the enemy's health. Chip damage on a boss is worth half; taking a fifth of a Lemurian's health, one and a half times; a one-shot, three times. Because it counts the share, it weighs the same on any difficulty and with any build. A critical strike is worth 1.5 times more on top.
-- A kill gives 3 points, plus 2 more for each kill before it in a streak, up to +10. Kills count as a streak if they are no more than 2 seconds apart.
-- The same kind of hit more than 8 times in a row is worth 60% until you mix in something else.
+A kill gives 3 points, plus 2 for each kill before it in a streak, up to +10. Kills no more than 2 seconds apart count as a streak.
 
-And how they go:
+Repeating yourself costs points. After 8 hits of the same kind in a row, each one is worth 60% until you mix in something else.
 
-- 2 seconds without points and the rank starts to fall, one step every 1.5 seconds.
-- Getting hit drops a rank. A hit for 20% of your max health or more drops two.
+The rank also falls. After 2 seconds without points it drops a step every 1.5 seconds. Getting hit drops a rank, and a hit for 20% of your max health or more drops two.
 
 ### Lunge
 
-Action in the air dashes you about 5 m toward the cursor, in any direction, up included. It hits everything on the way, and nothing can hurt you for a second after it starts.
+Action in the air dashes you about 5 m toward the cursor, in any direction, up included. It hits everything on the way, and nothing can hurt you for one second after it starts.
 
-You get one per jump, and not in the middle of a strike. The cooldown is 1.5 seconds, shown as a thin bar under your feet in your survivor's color.
+You get one lunge per jump, and you can't start it in the middle of a strike. The cooldown is 1.5 seconds and shows as a thin bar under your feet in your survivor's color.
 
 ### Launcher
 
-Action on the ground: a blow around you for 100% damage that throws nearby enemies up and stuns them for 2 seconds. Only enemies that walk and fall get thrown; the rest are just stunned.
+Action on the ground is a blow around you for 100% damage. It throws nearby enemies up and stuns them for 2 seconds. Only enemies that walk and fall get thrown; the others are just stunned.
 
-It has its own cooldown of 12 seconds, so the lunge stays ready. It shows as an orange bar under the lunge's.
+Its 12-second cooldown is separate from the lunge's, so the lunge stays ready. It shows as an orange bar under the lunge's bar.
 
 ![Melee HUD](https://raw.githubusercontent.com/GreenAlen22/rorr-PrimarySkillEvolution/main/melee.png)
 
@@ -203,9 +194,9 @@ It has its own cooldown of 12 seconds, so the lunge stays ready. It shows as an 
 <details>
 <summary><strong>Multiplayer</strong></summary>
 
-The mod works online. Everyone in the lobby needs it installed.
+The mod works online, and everyone in the lobby needs it installed.
 
-Your magazine, windows, stamina and series rank are yours alone, and other players don't see your bars. What the bars lead to is shared: buffs, Strafe arrows, chakrams, finisher effects and signatures look the same for everyone.
+Your magazine, windows, stamina and series rank are only on your screen. Other players don't see your bars, but they see the results: buffs, Strafe arrows, chakrams, finishers and signatures.
 
 Multiplayer hasn't been tested much yet. If something breaks, write to Discord: greenalen22.
 
