@@ -44,10 +44,18 @@ Attack speed makes reloads shorter, and the window shrinks along with the bar. I
 | ROBOMANDO | SINGLE FIRE | 10 | 1.2 s | ±30° |
 | Engineer | Tri-nade | 4 volleys | 1.5 s | no |
 | Engineer | Mortar Barrage | 16 shells | 1.6 s | no |
-| Sniper | Snipe | vanilla | vanilla | ±20° |
+| Sniper | Snipe | vanilla | vanilla | ±85° |
 | Enforcer | Shrapnel Grenade | vanilla | vanilla | ±40° |
 
 Reload times are at base attack speed. Pilot's two primaries keep separate magazines. Engineer's grenades and mortar shells count for Perfect Reload's healing.
+
+### Sniper
+
+Snipe keeps the vanilla reload: after every shot a marker runs along a bar, and stopping it in the perfect zone gives the next shot +60%. A perfect stop now also gives Perfect Reload, but no more than once every 7 seconds. Sniper reloads after every shot, and the other gunners lose their window for the same 7 seconds.
+
+### With Skills++
+
+With Skills++ installed, each level of a gunner's primary grows the magazine by a tenth, rounded up and at least one round, and widens the window by 2% of the bar, up to 40%. Commando goes 16 → 18 → 20, Enforcer 5 → 6 → 7. A level bought mid-magazine shows on the counter at once, and the next reload fills it.
 
 ### Mouse aim
 
@@ -125,7 +133,7 @@ Two meters appear in the top right corner, next to the timer. The one with a lig
 
 ### Stamina
 
-Every strike spends some stamina. A full bar lasts about four seconds of nonstop swinging. Stop for 2 seconds and it starts to refill, and it goes from empty to full in 1.5 seconds.
+Every strike that hits an enemy spends some stamina; swinging at the air costs nothing, and so do a lunge or a launcher that hit no one. A full bar lasts about four seconds of nonstop fighting. Stop for 2 seconds and it starts to refill, and it goes from empty to full in 1.5 seconds.
 
 If you run it down to zero, you get Breathless: your primary's strikes deal half damage until the bar is back to a third. Your other skills, the lunge and the launcher keep their full damage.
 
@@ -133,11 +141,15 @@ You can refill it without stopping. Once stamina drops below a third, a bar runs
 
 Hit or miss, the window is gone for 7 seconds. While that bar is running, Action goes to the window instead of the lunge.
 
+With Skills++ installed, each level of the melee primary adds 10% to the bar: a third more strikes at level 3 or so. The refill still takes 1.5 seconds from empty to full.
+
 ### Finisher and Rage
 
 Strikes that hit an enemy fill the rage meter. After 30 of them it goes off by itself. An explosion around you, about 4 m to each side, deals 500% damage, knocks enemies up and stuns them for 1.5 seconds. At the same time your survivor's signature goes off, and you get Rage for 8 seconds: every attack deals 35% more damage and heals you for 10% of the damage dealt.
 
 During Rage the meter drains, and strikes don't fill it. Nothing else empties it, not even dying.
+
+With Skills++ installed, each level of the melee primary makes Rage last 10% longer: 8.8 seconds at level 1, 10.4 at level 3.
 
 | Survivor | Signature |
 |---|---|
@@ -188,6 +200,30 @@ Action on the ground is a blow around you for 100% damage. It throws nearby enem
 Its 12-second cooldown is separate from the lunge's, so the lunge stays ready. It shows as an orange bar under the lunge's bar.
 
 ![Melee HUD](https://raw.githubusercontent.com/GreenAlen22/rorr-PrimarySkillEvolution/main/melee.png)
+
+</details>
+
+<details>
+<summary><strong>Settings</strong>: switches, meters position, reset</summary>
+
+Game settings > Mods tab > Primary Skill Evolution. Settings are kept between sessions.
+
+| Group | Setting | Off |
+|---|---|---|
+| Gunners | Magazine and reload | Gunners shoot as in vanilla |
+| Gunners | Perfect Reload | A reload has no window |
+| Gunners | Aim at cursor | Shots fly straight, as with vanilla mouse aim off |
+| Special primaries | Charge window | Pierce and Bullet Punch charge as in vanilla |
+| Special primaries | Cleaver catch | CHEF's cleaver comes back as in vanilla |
+| Melee | Stamina | No Breathless, no refill window, no Second Wind |
+| Melee | Finisher and Rage | No finisher bar, blow, signature or Rage |
+| Melee | Lunge and Launcher | Action only catches the stamina window |
+
+Online, the host's switches apply to everyone. Yours wait for a game you host or play alone.
+
+The interface is yours alone: the stamina and rage meters go to any corner or to a spot of your own, and the series rank and the screen effects (Mercenary's darkened screen, cuts and shatter, the mod's screen shake) can be hidden. Hiding the effects keeps the damage. With mouse aim on, the reload bar, the stamina window and Pierce's charge can be drawn as a ring around the cursor instead of a bar over the hero.
+
+Reset puts everything back. The Action key stays.
 
 </details>
 
