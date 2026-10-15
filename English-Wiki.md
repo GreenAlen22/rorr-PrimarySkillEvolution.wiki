@@ -37,7 +37,7 @@ Attack speed makes reloads shorter, and the window shrinks along with the bar. I
 | Survivor | Primary | Magazine | Reload | Aim cone |
 |---|---|:--:|:--:|:--:|
 | Commando | Double Tap | 16 | 1.2 s | ±35° |
-| Bandit | Blast | 6 | 1.3 s | ±25° |
+| Bandit | Blast | 8 | 1.3 s | ±25° |
 | Enforcer | Riot Shotgun | 5 | 1.8 s | ±20° |
 | Pilot | Clusterfire | 9 | 1.4 s | ±35° |
 | Pilot | Rapid Fire | 30 | 1.6 s | ±30° |
@@ -127,7 +127,7 @@ Two meters appear in the top right corner, next to the timer. The one with a lig
 
 Every strike spends some stamina. A full bar lasts about four seconds of nonstop swinging. Stop for 2 seconds and it starts to refill, and it goes from empty to full in 1.5 seconds.
 
-If you run it down to zero, you get Breathless: −30% attack speed and −30% damage until the bar is back to a third.
+If you run it down to zero, you get Breathless: your primary's strikes deal half damage until the bar is back to a third. Your other skills, the lunge and the launcher keep their full damage.
 
 You can refill it without stopping. Once stamina drops below a third, a bar runs over your head for 1.2 seconds with a window in the middle. Press Action or Interact while the marker is inside it. Stamina then fills up to 150%, with the extra shown in gold and spent first, and you get Second Wind: +20 armor for 7 seconds.
 
@@ -142,11 +142,11 @@ During Rage the meter drains, and strikes don't fill it. Nothing else empties it
 | Survivor | Signature |
 |---|---|
 | Bandit | 2 stacks of Standoff for 15 seconds, +25% damage each |
-| HAN-D | 2 drones, the kind he gets for kills |
+| HAN-D | 6 drones, the kind he gets for kills |
 | Miner | 10 pickaxes rain down around him, 200% damage each |
 | Sniper | Marks the 6 nearest enemies within 20 m for 8 seconds. His hits on them are always critical |
 | Acrid | Starts an Epidemic on the nearest enemy within 20 m |
-| Mercenary | Time stops and the screen gets cut 8 times. Each cut deals 150% to every enemy in view and keeps them from moving. Then the screen shatters for a final 500% and a 3-second stun. Mercenary can't be hurt while it plays |
+| Mercenary | Time stops and the screen gets cut 8 times. Each cut deals 75% to every enemy in view and keeps them from moving. Then the screen shatters for a final 300% and a 3-second stun. Mercenary can't be hurt while it plays |
 | Loader | Throws everything within 8 m sky-high for 1000% damage |
 | CHEF | While Rage lasts, every kill drops a snack, a temporary food item |
 | Drifter | 4 temporary items |
@@ -177,7 +177,7 @@ The rank also falls. After 2 seconds without points it drops a step every 1.5 se
 
 ### Lunge
 
-Action in the air dashes you about 5 m toward the cursor, in any direction, up included. It hits everything on the way, and nothing can hurt you for one second after it starts.
+Action in the air dashes you about 5 m toward the cursor, in any direction, up included. It hits everything on the way, and nothing can hurt you for a third of a second after it starts.
 
 You get one lunge per jump, and you can't start it in the middle of a strike. The cooldown is 1.5 seconds and shows as a thin bar under your feet in your survivor's color.
 
