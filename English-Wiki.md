@@ -16,7 +16,7 @@ What it does depends on who you play:
 <details>
 <summary><strong>Gunners</strong>: magazines, active reload, mouse aim</summary>
 
-Commando, Bandit, Enforcer, Pilot, ROBOMANDO and Engineer now run out of ammo. Every primary has a magazine, and the rounds left are shown above the primary skill icon, like `9/16`.
+Commando, Bandit, Enforcer, Pilot, ROBOMANDO, Engineer and Huntress with Pierce now run out of ammo. Every primary has a magazine, and the rounds left are shown above the primary skill icon, like `9/16`.
 
 ### Reloading
 
@@ -44,10 +44,11 @@ Attack speed makes reloads shorter, and the window shrinks along with the bar. I
 | ROBOMANDO | SINGLE FIRE | 10 | 1.2 s | ±30° |
 | Engineer | Tri-nade | 4 volleys | 1.5 s | no |
 | Engineer | Mortar Barrage | 16 shells | 1.6 s | no |
+| Huntress | Pierce | 4 arrows | 1.5 s | no |
 | Sniper | Snipe | vanilla | vanilla | ±85° |
 | Enforcer | Shrapnel Grenade | vanilla | vanilla | ±40° |
 
-Reload times are at base attack speed. Pilot's two primaries keep separate magazines. Engineer's grenades and mortar shells count for Perfect Reload's healing.
+Reload times are at base attack speed. Pilot's two primaries keep separate magazines. Engineer's grenades and mortar shells count for Perfect Reload's healing. A Pierce arrow is one round, charged or not, and its hits do not heal.
 
 ### Sniper
 
@@ -88,9 +89,11 @@ With or without a mark, every third hit on the same target is a critical strike 
 
 ### Huntress: Pierce, and Loader: Bullet Punch
 
-Both attacks charge before they fire. The charge now has a window between 70% and 85%, and a sound plays when the charge enters it. Huntress gets a bar over her head, and on Loader the window is drawn on his own charge bar.
+Both attacks charge before they fire. The charge now has a window between 65% and 85%, and a sound plays when the charge enters it. With Skills++, each level of the primary widens it toward the start by 2% of the charge, up to 40%: 45% to 85%. Huntress gets a bar over her head, and on Loader the window is drawn on his own charge bar.
 
 Release inside the window and the shot goes out fully charged. Pierce's arrow comes out twice as big, hitbox included. You also get Steady Hand, +30% attack speed for 7 seconds, which makes the next charge fill faster. There is no window while it lasts.
+
+The rest is each hero's own group: Pierce spends a round from the magazine (Gunners), Bullet Punch spends stamina and fills the finisher (Melee).
 
 ### CHEF: DICE
 
@@ -124,6 +127,7 @@ These attacks use the melee rules:
 | Miner | Throwing Axe | 10 |
 | Mercenary | Laser Sword | 14 |
 | Loader | Knuckleboom | 12 |
+| Loader | Bullet Punch | 4 |
 | Drifter | Blunt Force | 9 |
 | Bandit | Whip | 6 |
 | Sniper | Improvise | 5 |
@@ -150,6 +154,8 @@ Strikes that hit an enemy fill the rage meter. After 30 of them it goes off by i
 During Rage the meter drains, and strikes don't fill it. Nothing else empties it, not even dying.
 
 With Skills++ installed, each level of the melee primary makes Rage last 10% longer: 8.8 seconds at level 1, 10.4 at level 3.
+
+Survivors from other mods have no signature. Their finisher shows one shared blast in the survivor's color, and their Rage is stronger: every attack deals 50% more damage, heals for 15% of the damage dealt, and attack speed goes up by 20%. It lasts the same 8 seconds.
 
 | Survivor | Signature |
 |---|---|
